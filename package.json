@@ -1,0 +1,34 @@
+{
+  "name": "ecommerce-3d-model-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and Node.js library to validate GLB 3D product models against Shopify, Google Merchant Center, and Amazon Seller Central published requirements.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "validate-store-glb": "./bin/validate-glb.mjs"
+  },
+  "exports": {
+    ".": "./lib/store-rules.mjs",
+    "./inspector": "./lib/glb-inspector.mjs"
+  },
+  "keywords": [
+    "glb",
+    "gltf",
+    "shopify",
+    "usdz",
+    "amazon-3d",
+    "google-merchant-center",
+    "ecommerce-3d",
+    "webar",
+    "draco",
+    "validator"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://almighty.you/ecommerce-3d-model-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/ecommerce-3d-model-validator.git"
+  }
+}
